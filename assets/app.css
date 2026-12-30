@@ -311,7 +311,7 @@ main{overflow-x:clip}.les{scroll-margin-top:5rem}
 .fg .kscl{fill:color-mix(in srgb,#f7f2ec 90%,var(--bg));stroke:color-mix(in srgb,#8f7f86 70%,var(--ink))}.fg .kjel{fill:color-mix(in srgb,#f8d9c2 42%,var(--bg))}.fg .kwht{stroke:color-mix(in srgb,#a9744e 62%,var(--ink))}.fg .kwhi{stroke:color-mix(in srgb,#b09a5a 62%,var(--ink))}.fg .smi{stroke:color-mix(in srgb,#e79a86 86%,var(--bg))}.fg .osmi{stroke:color-mix(in srgb,#b0604c 66%,var(--ink))}.fg .lgi{stroke:color-mix(in srgb,#b0604c 80%,var(--bg))}.fg .olgi{stroke:color-mix(in srgb,#7e3a2c 70%,var(--ink))}.fg .gut{stroke:color-mix(in srgb,#c96a5e 78%,var(--bg))}.fg .ogut{stroke:color-mix(in srgb,#8a3a32 66%,var(--ink))}
 .fg .soil{fill:color-mix(in srgb,#9a6c3e 46%,var(--bg))}.fg .zpA,.fg .zpV,.fg .zpI{stroke-linejoin:round}.fg .zpV{stroke:color-mix(in srgb,#2f78c4 55%,var(--ink))}.fg .zpI{stroke:color-mix(in srgb,#c23b5a 55%,var(--ink))}.fg .flag{stroke:color-mix(in srgb,#5b7a68 60%,var(--ink));stroke-width:2.4}.fg .kves{stroke:color-mix(in srgb,#6b7f9a 60%,var(--ink))}.fg .xyc{stroke:color-mix(in srgb,#8a5a2a 86%,var(--bg))}
 /* the first visit: the words wait for their opening */
-.load .prog{opacity:0}
+.unveil .prog{opacity:0}
 .first .hero h1,.first .hero .lead,.first .hero .btns{opacity:0}
 /* four cards fill their row, so that no card is left alone */
 @media(min-width:1180px){.cards:has(>:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}}
